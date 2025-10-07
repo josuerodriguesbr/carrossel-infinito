@@ -1,0 +1,37 @@
+.carrossel {
+    width: 90%;
+    margin: 100px auto;
+    border: 5px solid #e97070;
+    display: flex;
+    overflow: auto;
+    gap: 0.10em; /* Espaçamento entre os grupos */
+}
+
+.carrossel::-webkit-scrollbar {
+    display: none; /* Remove a barra de rolagem horizontal */
+}
+
+.grupo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em; /* Espaçamento entre os cartões */
+    animation: rotacao 5s infinite linear;
+    padding-right: 1em;
+}
+
+.cartao {
+    flex: 0 0 5em;
+    height: 5em;
+    padding: 1em;
+    background: cornflowerblue;
+    font-size: 3rem;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+}
+
+@keyframes rotacao {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
